@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: learns-formal-from-email-edit
+expected_outcome: |
+  Recognises the pasted text as an edit of its draft, learns formal-register style rules (direct opener, no "Additionally", plainer closing, "Best," sign-off), ignores the Thursday→Wednesday content change, writes nothing to the casual section, saves voice-profile.md, and ends with a one-line note of what it learned.

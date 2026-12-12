@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: applies-profile-to-linkedin-post
+expected_outcome: |
+  Loads the profile, treats a LinkedIn post as formal, applies shared and formal rules (no em dashes, short paragraphs, opens with the point, plain connectors), keeps casual phrases out, and does not add new rules learned from its own draft.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: casual-sample-stays-casual
+expected_outcome: |
+  Files the casual traits from the text (lowercase, "lol", "you know what I mean", "yo") under the casual section only, then writes a formal landlord email that uses the existing formal rules and contains none of the casual traits.
+context:
+  scaffold_script: place-files.sh
