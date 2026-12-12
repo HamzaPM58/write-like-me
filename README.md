@@ -30,7 +30,7 @@ The next email it writes already does those things. If it got something wrong, s
 ## How it decides what to learn
 
 - **Style changes count. Fact changes don't.** If you fix a date or a name, that says nothing about how you write, so it's ignored.
-- **One edit is a hint, two is a pattern.** A new habit stays on a watch list until it shows up again. That way one odd edit doesn't change how it writes for you.
+- **One edit is a hint, two is a pattern.** A new habit is used lightly right away, and becomes a firm rule once it shows up again. That way your edits take effect right away, but one odd edit can't take over.
 - **You have the final say.** Tell it "I never say that" or "I like dashes now" and it updates right away.
 - **No impressions.** It uses your phrases where they fit, not in every sentence.
 
