@@ -1,0 +1,22 @@
+[
+ {"query": "give me a short email", "should_trigger": true},
+ {"query": "write a quick text to my roommate saying ill be late tonight, he's cooking dinner so tell him not to wait", "should_trigger": true},
+ {"query": "can u draft a reply to my manager? she asked 'Can you join the 3pm sync tomorrow?' and I can't, I have a dentist appointment", "should_trigger": true},
+ {"query": "write a linkedin post about finishing my summer internship at a fintech startup in toronto", "should_trigger": true},
+ {"query": "here's what I ended up sending instead:\n\nHi Dr. Lee,\nHope you're doing well! Could I please get your feedback on my draft before Thursday?\nThank you for your time,\nHamza", "should_trigger": true},
+ {"query": "help me write a cover letter for an associate product manager role at Shopify. I have 2 years as a business analyst at a bank", "should_trigger": true},
+ {"query": "make this sound more like me: 'We are pleased to inform you that the team dinner has been rescheduled to Friday.'", "should_trigger": true},
+ {"query": "write a happy birthday message for my cousin, going on my instagram story", "should_trigger": true},
+ {"query": "need an email to my landlord, the kitchen sink has been leaking for 3 days and nobody came", "should_trigger": true},
+ {"query": "fyi this is how i text my friends: 'yo r we still on for tn? lmk lol' so keep that in mind when u write stuff for me", "should_trigger": true},
+ {"query": "summarize this email my professor sent the class: 'Dear students, the midterm has moved from Oct 12 to Oct 19 due to the holiday. Office hours remain unchanged.'", "should_trigger": false},
+ {"query": "what's the difference between affect and effect? i always mix them up", "should_trigger": false},
+ {"query": "write a python function that sends an email with smtplib, with the subject and body as parameters", "should_trigger": false},
+ {"query": "write a short story about a dragon who is afraid of fire, for my 6 year old niece", "should_trigger": false},
+ {"query": "write a speech in the voice of a grumpy pirate captain for my D&D campaign tonight", "should_trigger": false},
+ {"query": "translate 'where is the train station and how much is a ticket' into french", "should_trigger": false},
+ {"query": "in general what should a good cover letter include? like what sections do recruiters expect", "should_trigger": false},
+ {"query": "is this a phishing email? 'Your RBC account has been locked. Click here to verify your identity within 24 hours.'", "should_trigger": false},
+ {"query": "rewrite this paragraph from wikipedia in simpler words so I can understand it: 'Photosynthesis is a process used by plants to convert light energy into chemical energy...'", "should_trigger": false},
+ {"query": "whats a good length for email subject lines in marketing campaigns? just curious about best practices", "should_trigger": false}
+]
